@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-11-28T16:01:11+00:00",
+  "imported_at": "2026-11-28T22:42:06+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -43316,9 +43316,172 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-army-at-rice/",
       "game_date": "2026-11-28",
       "title": "Army at Rice Injury Report — Week 13",
-      "reported": null,
-      "coverage": "pending",
-      "players": []
+      "reported": "Sat Nov 28, 9:00 AM PT",
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Army",
+          "player": "Taps Hananda",
+          "position": "CB",
+          "status": "Out"
+        },
+        {
+          "team": "Army",
+          "player": "Matt Gemma",
+          "position": "DL",
+          "status": "Questionable"
+        },
+        {
+          "team": "Army",
+          "player": "Sean Donovan",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Army",
+          "player": "Kai Woolfolk",
+          "position": "ILB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Army",
+          "player": "Brady Small",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Army",
+          "player": "Kyle Kloska",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Army",
+          "player": "Miles Hagan",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Army",
+          "player": "Paolo Gennarelli",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Army",
+          "player": "Rhett VanBoening",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Army",
+          "player": "Cameron Binkowski",
+          "position": "OLB",
+          "status": "Out"
+        },
+        {
+          "team": "Army",
+          "player": "David Thom-Rogers",
+          "position": "S",
+          "status": "Questionable"
+        },
+        {
+          "team": "Army",
+          "player": "Larry Pickett Jr.",
+          "position": "S",
+          "status": "Questionable"
+        },
+        {
+          "team": "Army",
+          "player": "Brady Mott",
+          "position": "SB",
+          "status": "Out"
+        },
+        {
+          "team": "Army",
+          "player": "Josh Milhollin",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Army",
+          "player": "Kavon Pointer",
+          "position": "WR",
+          "status": "Questionable"
+        },
+        {
+          "team": "Rice",
+          "player": "Jamir Benjamin",
+          "position": "CB",
+          "status": "Out"
+        },
+        {
+          "team": "Rice",
+          "player": "Kyren Condoll",
+          "position": "CB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Rice",
+          "player": "Tariq Watson",
+          "position": "CB",
+          "status": "Out"
+        },
+        {
+          "team": "Rice",
+          "player": "Chibby Nwajuaku",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Rice",
+          "player": "Ian Bothwell",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Rice",
+          "player": "Justin Powell",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Rice",
+          "player": "Quinton Jackson",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Rice",
+          "player": "Michael Amey III",
+          "position": "S",
+          "status": "Out"
+        },
+        {
+          "team": "Rice",
+          "player": "Jai Jacobs-Ford",
+          "position": "SL",
+          "status": "Out"
+        },
+        {
+          "team": "Rice",
+          "player": "Colten Cole",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "Rice",
+          "player": "Preston Zinter",
+          "position": "TE",
+          "status": "Questionable"
+        },
+        {
+          "team": "Rice",
+          "player": "Owen Carter",
+          "position": "WR",
+          "status": "Out"
+        }
+      ]
     },
     {
       "url": "https://kickoffstatus.com/games/2026-11-28-auburn-at-alabama/",
@@ -43534,7 +43697,7 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-boise-state-at-colorado-state/",
       "game_date": "2026-11-28",
       "title": "Boise State at Colorado State Injury Report — Week 13",
-      "reported": "Fri Nov 27, 7:09 PM PT",
+      "reported": "Sat Nov 28, 1:09 PM PT",
       "coverage": "report",
       "players": [
         {
@@ -43547,13 +43710,19 @@
           "team": "Boise State",
           "player": "Syncere Brackett-Lambey",
           "position": "ILB",
-          "status": "Probable"
+          "status": "Available"
+        },
+        {
+          "team": "Boise State",
+          "player": "Carson Rasmmusen",
+          "position": "OL",
+          "status": "Out"
         },
         {
           "team": "Boise State",
           "player": "Carson Rasmussen",
           "position": "OL",
-          "status": "Out"
+          "status": "Not Listed"
         },
         {
           "team": "Colorado State",
@@ -43565,13 +43734,13 @@
           "team": "Colorado State",
           "player": "Caleb Pressley",
           "position": "DB",
-          "status": "Doubtful"
+          "status": "Game-Time Decision"
         },
         {
           "team": "Colorado State",
           "player": "CJ Blocker",
           "position": "DB",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "Colorado State",
@@ -43589,7 +43758,7 @@
           "team": "Colorado State",
           "player": "Elijah McCantos",
           "position": "DB",
-          "status": "Out"
+          "status": "Not Listed"
         },
         {
           "team": "Colorado State",
@@ -43649,7 +43818,7 @@
           "team": "Colorado State",
           "player": "Mukendi Wa Kalonji",
           "position": "DL",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Colorado State",
@@ -43781,7 +43950,7 @@
           "team": "Colorado State",
           "player": "Pearce Spurlin",
           "position": "TE",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Colorado State",
@@ -43954,14 +44123,146 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-central-michigan-at-ball-state/",
       "game_date": "2026-11-28",
       "title": "Central Michigan at Ball State Injury Report — Week 13",
-      "reported": null,
+      "reported": "Sat Nov 28, 8:00 AM PT",
       "coverage": "report",
       "players": [
+        {
+          "team": "Ball State",
+          "player": "Tobi Adewoyin",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "Ball State",
+          "player": "Austin Stief",
+          "position": "DE",
+          "status": "Out"
+        },
+        {
+          "team": "Ball State",
+          "player": "Ben Marsh",
+          "position": "DE",
+          "status": "Out"
+        },
+        {
+          "team": "Ball State",
+          "player": "Khristian Zachary",
+          "position": "DT",
+          "status": "Out"
+        },
+        {
+          "team": "Ball State",
+          "player": "Mason Holbrook",
+          "position": "DT",
+          "status": "Out"
+        },
+        {
+          "team": "Ball State",
+          "player": "Michael Thacker",
+          "position": "DT",
+          "status": "Out"
+        },
+        {
+          "team": "Ball State",
+          "player": "Blake Scriber",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Ball State",
+          "player": "Kaden Mayle",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Ball State",
+          "player": "Ryan Eldridge",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Ball State",
+          "player": "Zach Bandy",
+          "position": "OL",
+          "status": "Out"
+        },
         {
           "team": "Ball State",
           "player": "Angel Flores Central Michigan",
           "position": "QB",
           "status": "Out For Season"
+        },
+        {
+          "team": "Ball State",
+          "player": "Jalen Bonds",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Ball State",
+          "player": "Cole Coonrod",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "Ball State",
+          "player": "Mason Riggins",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "Ball State",
+          "player": "Sean Ward",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "Ball State",
+          "player": "Derion Talbert",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Hunter Zirkle",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Joey VanWetzinga",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Korver Demma",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Victor Earl",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Xavier White",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Angel Flores",
+          "position": "QB",
+          "status": "Out"
+        },
+        {
+          "team": "Central Michigan",
+          "player": "Tommy McIntosh",
+          "position": "WR",
+          "status": "Out"
         }
       ]
     },
@@ -43969,7 +44270,7 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-cincinnati-at-byu/",
       "game_date": "2026-11-28",
       "title": "Cincinnati at BYU Injury Report — Week 13",
-      "reported": "Fri Nov 27, 7:00 PM PT",
+      "reported": "Sat Nov 28, 11:00 AM PT",
       "coverage": "report",
       "players": [
         {
@@ -43982,7 +44283,7 @@
           "team": "BYU",
           "player": "Isaiah Glasker",
           "position": "LB",
-          "status": "Doubtful"
+          "status": "Game-Time Decision"
         },
         {
           "team": "BYU",
@@ -44000,7 +44301,7 @@
           "team": "BYU",
           "player": "Roger Saleapaga II",
           "position": "TE",
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "team": "BYU",
@@ -44018,13 +44319,13 @@
           "team": "Cincinnati",
           "player": "Filip Maciorowski",
           "position": "ILB",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Cincinnati",
           "player": "Marqavious Saboor",
           "position": "OLB",
-          "status": "Probable"
+          "status": "Out"
         },
         {
           "team": "Cincinnati",
@@ -44155,14 +44456,14 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-duke-at-wake-forest/",
       "game_date": "2026-11-28",
       "title": "Duke at Wake Forest Injury Report — Week 13",
-      "reported": "Fri Nov 27, 5:00 PM PT",
+      "reported": "Sat Nov 28, 10:30 AM PT",
       "coverage": "report",
       "players": [
         {
           "team": "Duke",
           "player": "Kyon Loud",
           "position": "CB",
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "team": "Duke",
@@ -44258,13 +44559,13 @@
           "team": "Wake Forest",
           "player": "Brandon Smiley",
           "position": "DL",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Wake Forest",
           "player": "Langston Hardy",
           "position": "DL",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Wake Forest",
@@ -44282,7 +44583,7 @@
           "team": "Wake Forest",
           "player": "John Ohnegian",
           "position": "OL",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Wake Forest",
@@ -44308,9 +44609,148 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-florida-atlantic-at-east-carolina/",
       "game_date": "2026-11-28",
       "title": "Florida Atlantic at East Carolina Injury Report — Week 13",
-      "reported": null,
-      "coverage": "pending",
-      "players": []
+      "reported": "Sat Nov 28, 8:00 AM PT",
+      "coverage": "report",
+      "players": [
+        {
+          "team": "East Carolina",
+          "player": "Adam Cole",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "East Carolina",
+          "player": "Ayden Duncanson",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "East Carolina",
+          "player": "David Coleman Jr.",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "East Carolina",
+          "player": "DeMarius Hines",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "East Carolina",
+          "player": "Brock Spalding",
+          "position": "WR",
+          "status": "Questionable"
+        },
+        {
+          "team": "East Carolina",
+          "player": "Jeremiah Melvin",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Florida Atlantic",
+          "player": "Brenden Guidroz",
+          "position": "DB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Florida Atlantic",
+          "player": "Blake Burris",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Florida Atlantic",
+          "player": "Lebron Edmond",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Florida Atlantic",
+          "player": "Deshaun Batiste",
+          "position": "EDG",
+          "status": "Questionable"
+        },
+        {
+          "team": "Florida Atlantic",
+          "player": "Collin Rogers",
+          "position": "K",
+          "status": "Questionable"
+        },
+        {
+          "team": "Florida Atlantic",
+          "player": "Char'Quez Lee",
+          "position": "LB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Florida Atlantic",
+          "player": "Leon Hart Jr.",
+          "position": "LB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Florida Atlantic",
+          "player": "Aiden Jones",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Florida Atlantic",
+          "player": "Owen Cheatham",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Florida Atlantic",
+          "player": "Vincent Fiacable",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Florida Atlantic",
+          "player": "Kaden Shields-Dutton",
+          "position": "RB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Florida Atlantic",
+          "player": "AJ Johnson",
+          "position": "TE",
+          "status": "Questionable"
+        },
+        {
+          "team": "Florida Atlantic",
+          "player": "Brooks Johnson",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "Florida Atlantic",
+          "player": "Peter Cannon",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "Florida Atlantic",
+          "player": "Chase Hanning",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Florida Atlantic",
+          "player": "Easton Messer",
+          "position": "WR",
+          "status": "Questionable"
+        },
+        {
+          "team": "Florida Atlantic",
+          "player": "RJ Garcia II",
+          "position": "WR",
+          "status": "Out"
+        }
+      ]
     },
     {
       "url": "https://kickoffstatus.com/games/2026-11-28-georgia-tech-at-georgia/",
@@ -44514,15 +44954,166 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-jacksonville-state-at-delaware/",
       "game_date": "2026-11-28",
       "title": "Jacksonville State at Delaware Injury Report — Week 13",
-      "reported": null,
-      "coverage": "pending",
-      "players": []
+      "reported": "Sat Nov 28, 8:38 AM PT",
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Delaware",
+          "player": "James Steel",
+          "position": "DE",
+          "status": "Out"
+        },
+        {
+          "team": "Delaware",
+          "player": "Noah Frazier",
+          "position": "DT",
+          "status": "Out"
+        },
+        {
+          "team": "Delaware",
+          "player": "Colin Gallagher",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Delaware",
+          "player": "Greg Spiller",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "JQ Brooks",
+          "position": "CB",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "RJ Rainer",
+          "position": "CB",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Mac Sanders",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Caleb Holmes",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Cameron Stancil",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Jeremiah Orr",
+          "position": "OL",
+          "status": "Questionable"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Lance Johnson",
+          "position": "OL",
+          "status": "Questionable"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Ryland Bragg",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Andrew Paul",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Lucas Farrington",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Marc Woods",
+          "position": "S",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Rob Billings",
+          "position": "S",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Walker O'Steen",
+          "position": "S",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "David Alpers",
+          "position": "TE",
+          "status": "Questionable"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Kam Bell",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Luke Gilbert",
+          "position": "TE",
+          "status": "Questionable"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Shane Payton Hodges",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Cianan Williams",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Franklin Baret Jr.",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Gabe Glover",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Nabi Hoyt",
+          "position": "WR",
+          "status": "Out"
+        }
+      ]
     },
     {
       "url": "https://kickoffstatus.com/games/2026-11-28-kansas-at-oklahoma-state/",
       "game_date": "2026-11-28",
       "title": "Kansas at Oklahoma State Injury Report — Week 13",
-      "reported": "Fri Nov 27, 7:00 PM PT",
+      "reported": "Sat Nov 28, 1:45 PM PT",
       "coverage": "report",
       "players": [
         {
@@ -44547,7 +45138,7 @@
           "team": "Kansas",
           "player": "Kasen Carpenter",
           "position": "OL",
-          "status": "Probable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "Kansas",
@@ -44577,19 +45168,19 @@
           "team": "Oklahoma State",
           "player": "Landon Dean",
           "position": "DT",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "Oklahoma State",
           "player": "Tate Romney",
           "position": "LB",
-          "status": "Doubtful"
+          "status": "Game-Time Decision"
         },
         {
           "team": "Oklahoma State",
           "player": "Harrison Dempsey",
           "position": "S",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "Oklahoma State",
@@ -44609,7 +45200,7 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-kansas-state-at-iowa-state/",
       "game_date": "2026-11-28",
       "title": "Kansas State at Iowa State Injury Report — Week 13",
-      "reported": "Fri Nov 27, 7:00 PM PT",
+      "reported": "Sat Nov 28, 9:30 AM PT",
       "coverage": "report",
       "players": [
         {
@@ -44640,13 +45231,13 @@
           "team": "Kansas State",
           "player": "Ben Osueke",
           "position": "CB",
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "team": "Kansas State",
           "player": "Zashon Rich",
           "position": "CB",
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "team": "Kansas State",
@@ -44658,7 +45249,7 @@
           "team": "Kansas State",
           "player": "Holden Bass",
           "position": "DT",
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "team": "Kansas State",
@@ -44676,7 +45267,7 @@
           "team": "Kansas State",
           "player": "Dillon Duff",
           "position": "QB",
-          "status": "Doubtful"
+          "status": "Out"
         }
       ]
     },
@@ -44689,12 +45280,256 @@
       "players": []
     },
     {
+      "url": "https://kickoffstatus.com/games/2026-11-28-kennesaw-state-at-wku/",
+      "game_date": "2026-11-28",
+      "title": "Kennesaw State at WKU Injury Report — Week 13",
+      "reported": "Sat Nov 28, 5:41 AM PT",
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Kennesaw State",
+          "player": "Ja'Lyen Judson",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "Kennesaw State",
+          "player": "Kaleb Gray",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "Kennesaw State",
+          "player": "Luke Evans",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "Kennesaw State",
+          "player": "Tony Williams Jr.",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "Kennesaw State",
+          "player": "Zakir Abdul-Salaam",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Kennesaw State",
+          "player": "Donovan Westmoreland",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Kennesaw State",
+          "player": "Enrico Maghelli",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Kennesaw State",
+          "player": "Luke Duska",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Kennesaw State",
+          "player": "Rickie Collins",
+          "position": "QB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Kennesaw State",
+          "player": "Zion Booker",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "WKU",
+          "player": "Nathan Gonzales",
+          "position": "DE",
+          "status": "Out"
+        },
+        {
+          "team": "WKU",
+          "player": "Sincere Baines",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "WKU",
+          "player": "Nigel Johnson",
+          "position": "WR",
+          "status": "Out"
+        }
+      ]
+    },
+    {
       "url": "https://kickoffstatus.com/games/2026-11-28-liberty-at-missouri-state/",
       "game_date": "2026-11-28",
       "title": "Liberty at Missouri State Injury Report — Week 13",
-      "reported": null,
-      "coverage": "pending",
-      "players": []
+      "reported": "Sat Nov 28, 3:19 AM PT",
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Liberty",
+          "player": "Kennedi Bailey",
+          "position": "CB",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Aaron Hester",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Markus Clark",
+          "position": "DL",
+          "status": "Questionable"
+        },
+        {
+          "team": "Liberty",
+          "player": "Tyler Black",
+          "position": "K",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Deuce Spurlock",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Kyle Ferm",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Austin Anderson",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Erwil Anthony, Jr.",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Cam Wood",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Justin Marshall",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Bryce Randolph",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Makai Jackson",
+          "position": "WR",
+          "status": "Questionable"
+        },
+        {
+          "team": "Missouri State",
+          "player": "Gionni McBride",
+          "position": "CB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Missouri State",
+          "player": "Dylan Dixson",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "Missouri State",
+          "player": "Kellen Lindstrom",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Missouri State",
+          "player": "Malachi Madison",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Missouri State",
+          "player": "Markell Chapman",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Missouri State",
+          "player": "Josh Deal",
+          "position": "K",
+          "status": "Out"
+        },
+        {
+          "team": "Missouri State",
+          "player": "Caleb Olabode",
+          "position": "LB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Missouri State",
+          "player": "Cooper Roy",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Missouri State",
+          "player": "Heiko Malone",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Missouri State",
+          "player": "Matthew Greene",
+          "position": "OL",
+          "status": "Questionable"
+        },
+        {
+          "team": "Missouri State",
+          "player": "Jambres Dubar",
+          "position": "RB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Missouri State",
+          "player": "Josh Joyner",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Missouri State",
+          "player": "Brycen Dorsey",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Missouri State",
+          "player": "Sean Reese",
+          "position": "WR",
+          "status": "Out"
+        }
+      ]
     },
     {
       "url": "https://kickoffstatus.com/games/2026-11-28-louisiana-at-georgia-state/",
@@ -44984,7 +45819,7 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-lsu-at-arkansas/",
       "game_date": "2026-11-28",
       "title": "LSU at Arkansas Injury Report — Week 13",
-      "reported": "Fri Nov 27, 5:10 PM PT",
+      "reported": "Sat Nov 28, 8:15 AM PT",
       "coverage": "report",
       "players": [
         {
@@ -44997,19 +45832,19 @@
           "team": "Arkansas",
           "player": "Brylan Green",
           "position": "DB",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "Arkansas",
           "player": "Phoenix Jackson",
           "position": "LB",
-          "status": "Questionable"
+          "status": "Available"
         },
         {
           "team": "Arkansas",
           "player": "Kavion Broussard",
           "position": "OL",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Arkansas",
@@ -45027,7 +45862,7 @@
           "team": "LSU",
           "player": "Aidan Anding",
           "position": "CB",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "LSU",
@@ -45057,7 +45892,7 @@
           "team": "LSU",
           "player": "Jhase Thomas",
           "position": "S",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "LSU",
@@ -45069,7 +45904,7 @@
           "team": "LSU",
           "player": "Jackson Harris",
           "position": "WR",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "LSU",
@@ -45419,7 +46254,7 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-michigan-state-at-rutgers/",
       "game_date": "2026-11-28",
       "title": "Michigan State at Rutgers Injury Report — Week 13",
-      "reported": "Fri Nov 27, 5:00 PM PT",
+      "reported": "Sat Nov 28, 11:15 AM PT",
       "coverage": "report",
       "players": [
         {
@@ -45432,13 +46267,13 @@
           "team": "Michigan State",
           "player": "Ben Roberts",
           "position": "DL",
-          "status": "Questionable"
+          "status": "Available"
         },
         {
           "team": "Michigan State",
           "player": "Eli Coenen",
           "position": "DL",
-          "status": "Questionable"
+          "status": "Available"
         },
         {
           "team": "Michigan State",
@@ -45480,7 +46315,7 @@
           "team": "Michigan State",
           "player": "Cam Fancher",
           "position": "QB",
-          "status": "Questionable"
+          "status": "Available"
         },
         {
           "team": "Michigan State",
@@ -45504,13 +46339,13 @@
           "team": "Michigan State",
           "player": "Michael Richard",
           "position": "S",
-          "status": "Questionable"
+          "status": "Available"
         },
         {
           "team": "Michigan State",
           "player": "Brennan Parachek",
           "position": "TE",
-          "status": "Questionable"
+          "status": "Available"
         },
         {
           "team": "Michigan State",
@@ -45528,7 +46363,7 @@
           "team": "Michigan State",
           "player": "Rodney Bullard Jr.",
           "position": "WR",
-          "status": "Questionable"
+          "status": "Available"
         },
         {
           "team": "Rutgers",
@@ -45552,7 +46387,7 @@
           "team": "Rutgers",
           "player": "Sage Clawges",
           "position": "DB",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Rutgers",
@@ -45570,7 +46405,7 @@
           "team": "Rutgers",
           "player": "Joey Kopec",
           "position": "LB",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Rutgers",
@@ -45582,13 +46417,13 @@
           "team": "Rutgers",
           "player": "AJ Surace",
           "position": "QB",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "Rutgers",
           "player": "Dylan Lonergan",
           "position": "QB",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Rutgers",
@@ -45600,13 +46435,13 @@
           "team": "Rutgers",
           "player": "Antwan Raymond",
           "position": "RB",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "Rutgers",
           "player": "Dyzier Carter",
           "position": "WR",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Rutgers",
@@ -45956,7 +46791,7 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-nevada-at-unlv/",
       "game_date": "2026-11-28",
       "title": "Nevada at UNLV Injury Report — Week 13",
-      "reported": "Thu Nov 26, 3:24 PM PT",
+      "reported": "Sat Nov 28, 2:21 PM PT",
       "coverage": "report",
       "players": [
         {
@@ -46048,6 +46883,153 @@
       "players": []
     },
     {
+      "url": "https://kickoffstatus.com/games/2026-11-28-new-mexico-state-at-mtsu/",
+      "game_date": "2026-11-28",
+      "title": "New Mexico State at MTSU Injury Report — Week 13",
+      "reported": "Sat Nov 28, 5:22 AM PT",
+      "coverage": "report",
+      "players": [
+        {
+          "team": "MTSU",
+          "player": "Ethan Sherman",
+          "position": "CB",
+          "status": "Out"
+        },
+        {
+          "team": "MTSU",
+          "player": "Micah Smith",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "MTSU",
+          "player": "Robert Lathon Jr.",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "MTSU",
+          "player": "Kalen Woods",
+          "position": "S",
+          "status": "Out"
+        },
+        {
+          "team": "MTSU",
+          "player": "Tayvion Galloway",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "MTSU",
+          "player": "Landon Collins",
+          "position": "WR",
+          "status": "Questionable"
+        },
+        {
+          "team": "MTSU",
+          "player": "Zaidyn Moore",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "New Mexico State",
+          "player": "Josiah Charles",
+          "position": "CB",
+          "status": "Out"
+        },
+        {
+          "team": "New Mexico State",
+          "player": "Brad Vislisel",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "New Mexico State",
+          "player": "Jeremiah Sandiford",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "New Mexico State",
+          "player": "Josiah Jackson",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "New Mexico State",
+          "player": "Ilya Uvaydov",
+          "position": "K",
+          "status": "Out"
+        },
+        {
+          "team": "New Mexico State",
+          "player": "Drake Williams",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "New Mexico State",
+          "player": "Mark Chapman",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "New Mexico State",
+          "player": "Bernock Iya",
+          "position": "S",
+          "status": "Out"
+        },
+        {
+          "team": "New Mexico State",
+          "player": "Tayden Barnes",
+          "position": "S",
+          "status": "Out"
+        },
+        {
+          "team": "New Mexico State",
+          "player": "Xavier Rucker",
+          "position": "S",
+          "status": "Out"
+        },
+        {
+          "team": "New Mexico State",
+          "player": "Jerry Lydiatt",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "New Mexico State",
+          "player": "Josiah Thomas",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "New Mexico State",
+          "player": "Ray Lotten",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "New Mexico State",
+          "player": "Brodie Malone-Bradford",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "New Mexico State",
+          "player": "Jaylen Stokes",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "New Mexico State",
+          "player": "TK King",
+          "position": "WR",
+          "status": "Out"
+        }
+      ]
+    },
+    {
       "url": "https://kickoffstatus.com/games/2026-11-28-notre-dame-at-syracuse/",
       "game_date": "2026-11-28",
       "title": "Notre Dame at Syracuse Injury Report — Week 13",
@@ -46059,7 +47041,7 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-oklahoma-at-missouri/",
       "game_date": "2026-11-28",
       "title": "Oklahoma at Missouri Injury Report — Week 13",
-      "reported": "Fri Nov 27, 5:10 PM PT",
+      "reported": "Sat Nov 28, 11:45 AM PT",
       "coverage": "report",
       "players": [
         {
@@ -46078,7 +47060,7 @@
           "team": "Missouri",
           "player": "Brett Le Blanc",
           "position": "LS",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "team": "Missouri",
@@ -46108,7 +47090,7 @@
           "team": "Oklahoma",
           "player": "Kenny Ozowalu",
           "position": "DL",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Oklahoma",
@@ -46120,7 +47102,7 @@
           "team": "Oklahoma",
           "player": "E'Marion Harris",
           "position": "OL",
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "team": "Oklahoma",
@@ -46162,7 +47144,7 @@
           "team": "Oklahoma",
           "player": "Parker Livingstone",
           "position": "WR",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Oklahoma",
@@ -46329,7 +47311,7 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-penn-state-at-maryland/",
       "game_date": "2026-11-28",
       "title": "Penn State at Maryland Injury Report — Week 13",
-      "reported": "Fri Nov 27, 5:00 PM PT",
+      "reported": "Sat Nov 28, 10:30 AM PT",
       "coverage": "report",
       "players": [
         {
@@ -46348,25 +47330,25 @@
           "team": "Maryland",
           "player": "Jordan Scruggs",
           "position": "DB",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Maryland",
           "player": "Lavain Scruggs",
           "position": "DB",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Maryland",
           "player": "Daniel Wingate",
           "position": "LB",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Maryland",
           "player": "Nahsir Taylor",
           "position": "LB",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Maryland",
@@ -46378,7 +47360,7 @@
           "team": "Maryland",
           "player": "Amory Hills",
           "position": "OL",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Maryland",
@@ -46390,7 +47372,7 @@
           "team": "Maryland",
           "player": "Cardell Williams",
           "position": "QB",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "Maryland",
@@ -46408,13 +47390,13 @@
           "team": "Maryland",
           "player": "Terrez Worthy",
           "position": "RB",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Maryland",
           "player": "Chris Durr Jr.",
           "position": "WR",
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "team": "Maryland",
@@ -46444,7 +47426,7 @@
           "team": "Penn State",
           "player": "Caleb Bacon",
           "position": "DE",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "team": "Penn State",
@@ -46456,7 +47438,7 @@
           "team": "Penn State",
           "player": "Ty Blanding",
           "position": "DT",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "Penn State",
@@ -46468,7 +47450,7 @@
           "team": "Penn State",
           "player": "Brock Riker",
           "position": "OL",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "team": "Penn State",
@@ -46480,25 +47462,25 @@
           "team": "Penn State",
           "player": "Trevor Buhr",
           "position": "OL",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "Penn State",
           "player": "Lucas Tenbrock",
           "position": "P",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "team": "Penn State",
           "player": "Cam Wallace",
           "position": "RB",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "team": "Penn State",
           "player": "Carson Hansen",
           "position": "RB",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "Penn State",
@@ -46510,7 +47492,7 @@
           "team": "Penn State",
           "player": "Andrew Rappleyea",
           "position": "TE",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "Penn State",
@@ -46725,7 +47707,7 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-purdue-at-indiana/",
       "game_date": "2026-11-28",
       "title": "Purdue at Indiana Injury Report — Week 13",
-      "reported": "Fri Nov 27, 5:00 PM PT",
+      "reported": "Sat Nov 28, 2:00 PM PT",
       "coverage": "report",
       "players": [
         {
@@ -46756,13 +47738,13 @@
           "team": "Indiana",
           "player": "Adedamola Ajani",
           "position": "OL",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Indiana",
           "player": "Austin Leibfried",
           "position": "OL",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Indiana",
@@ -46780,7 +47762,7 @@
           "team": "Indiana",
           "player": "Khobie Martin",
           "position": "RB",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "team": "Purdue",
@@ -46814,15 +47796,196 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-sam-houston-at-fiu/",
       "game_date": "2026-11-28",
       "title": "Sam Houston at FIU Injury Report — Week 13",
-      "reported": null,
-      "coverage": "pending",
-      "players": []
+      "reported": "Sat Nov 28, 6:39 AM PT",
+      "coverage": "report",
+      "players": [
+        {
+          "team": "FIU",
+          "player": "Jahmani Chin-Suer",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "FIU",
+          "player": "Ormond Wallace",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "FIU",
+          "player": "Shamir Sterlin",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "FIU",
+          "player": "Dante Anderson",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "FIU",
+          "player": "Richard Nwaukoni",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "FIU",
+          "player": "Noah Sidan",
+          "position": "K",
+          "status": "Out"
+        },
+        {
+          "team": "FIU",
+          "player": "Oscar Colon",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "FIU",
+          "player": "Spencer Webb",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "FIU",
+          "player": "Ayden Passley",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "FIU",
+          "player": "Davis Brown",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "FIU",
+          "player": "Greg Gaines",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "FIU",
+          "player": "Kenny Williams",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Sam Houston",
+          "player": "Dravon Wilson",
+          "position": "DB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Sam Houston",
+          "player": "Railyn Adams",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "Sam Houston",
+          "player": "Brody Henderson",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Sam Houston",
+          "player": "Caius Coy",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Sam Houston",
+          "player": "Elijah Groves",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Sam Houston",
+          "player": "Brock Stukes",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Sam Houston",
+          "player": "Carter Kadow",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Sam Houston",
+          "player": "Isaac Sohn",
+          "position": "OL",
+          "status": "Questionable"
+        },
+        {
+          "team": "Sam Houston",
+          "player": "Josiah Chenault",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Sam Houston",
+          "player": "Myles Joseph",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Sam Houston",
+          "player": "DJ Bailey",
+          "position": "QB",
+          "status": "Out"
+        },
+        {
+          "team": "Sam Houston",
+          "player": "Landyn Locke",
+          "position": "QB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Sam Houston",
+          "player": "Jerrian Parker",
+          "position": "RB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Sam Houston",
+          "player": "Kaden Winkfield",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Sam Houston",
+          "player": "Brock Kuhl",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "Sam Houston",
+          "player": "Jack Merryman",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "Sam Houston",
+          "player": "Kamari Maxwell",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Sam Houston",
+          "player": "Kyan Berry-Johnson",
+          "position": "WR",
+          "status": "Out"
+        }
+      ]
     },
     {
       "url": "https://kickoffstatus.com/games/2026-11-28-san-diego-state-at-washington-state/",
       "game_date": "2026-11-28",
       "title": "San Diego State at Washington State Injury Report — Week 13",
-      "reported": "Fri Nov 27, 7:11 PM PT",
+      "reported": "Sat Nov 28, 1:39 PM PT",
       "coverage": "report",
       "players": [
         {
@@ -46847,7 +48010,7 @@
           "team": "San Diego State",
           "player": "Gavriel Lightfoot",
           "position": "DL",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "San Diego State",
@@ -46859,13 +48022,13 @@
           "team": "San Diego State",
           "player": "Tano Letuli",
           "position": "ILB",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "San Diego State",
           "player": "Dennis Jones",
           "position": "OL",
-          "status": "Doubtful"
+          "status": "Game-Time Decision"
         },
         {
           "team": "San Diego State",
@@ -46877,7 +48040,7 @@
           "team": "San Diego State",
           "player": "Coelho, Dominic",
           "position": "OLB",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "San Diego State",
@@ -46889,7 +48052,7 @@
           "team": "San Diego State",
           "player": "Javion Kinnard",
           "position": "RB",
-          "status": "Questionable"
+          "status": "Available"
         },
         {
           "team": "San Diego State",
@@ -46907,19 +48070,19 @@
           "team": "San Diego State",
           "player": "Jackson Ford",
           "position": "TE",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "San Diego State",
           "player": "Kime Fangupo",
           "position": "TE",
-          "status": "Questionable"
+          "status": "Available"
         },
         {
           "team": "San Diego State",
           "player": "Bert Emanuel Jr",
           "position": "WR",
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "team": "San Diego State",
@@ -46937,13 +48100,13 @@
           "team": "San Diego State",
           "player": "Jaylon Hawkins",
           "position": "WR",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "Washington State",
           "player": "Jalil Tucker",
           "position": "DB",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "Washington State",
@@ -46957,7 +48120,7 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-smu-at-stanford/",
       "game_date": "2026-11-28",
       "title": "SMU at Stanford Injury Report — Week 13",
-      "reported": "Fri Nov 27, 8:00 PM PT",
+      "reported": "Sat Nov 28, 10:30 AM PT",
       "coverage": "report",
       "players": [
         {
@@ -46982,7 +48145,7 @@
           "team": "SMU",
           "player": "Brandon Miyazono",
           "position": "LB",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "SMU",
@@ -46994,7 +48157,7 @@
           "team": "SMU",
           "player": "Addison Nichols",
           "position": "OL",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "SMU",
@@ -47108,7 +48271,7 @@
           "team": "Stanford",
           "player": "Jay Miller",
           "position": "OL",
-          "status": "Questionable"
+          "status": "Available"
         },
         {
           "team": "Stanford",
@@ -47120,7 +48283,7 @@
           "team": "Stanford",
           "player": "Simione Pale",
           "position": "OL",
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "team": "Stanford",
@@ -47665,23 +48828,379 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-tulane-at-south-florida/",
       "game_date": "2026-11-28",
       "title": "Tulane at South Florida Injury Report — Week 13",
-      "reported": null,
-      "coverage": "pending",
-      "players": []
+      "reported": "Sat Nov 28, 10:30 AM PT",
+      "coverage": "report",
+      "players": [
+        {
+          "team": "South Florida",
+          "player": "Deylen Platt",
+          "position": "CB",
+          "status": "Out"
+        },
+        {
+          "team": "South Florida",
+          "player": "Ryan Jenkins",
+          "position": "DT",
+          "status": "Out"
+        },
+        {
+          "team": "South Florida",
+          "player": "Shamar Meikle",
+          "position": "JCK",
+          "status": "Questionable"
+        },
+        {
+          "team": "South Florida",
+          "player": "Iverson Garcia-Ponce",
+          "position": "NT",
+          "status": "Out"
+        },
+        {
+          "team": "South Florida",
+          "player": "Cash Hudson",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "South Florida",
+          "player": "Michael Wooten",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "South Florida",
+          "player": "Thomas Shrader",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "South Florida",
+          "player": "D.J. Crowther",
+          "position": "RB",
+          "status": "Questionable"
+        },
+        {
+          "team": "South Florida",
+          "player": "A'Mon Lane-Ganus",
+          "position": "S",
+          "status": "Out"
+        },
+        {
+          "team": "South Florida",
+          "player": "Arhmad Branch",
+          "position": "WR",
+          "status": "Questionable"
+        },
+        {
+          "team": "South Florida",
+          "player": "Bryson Rodgers",
+          "position": "WR",
+          "status": "Questionable"
+        },
+        {
+          "team": "South Florida",
+          "player": "Gabe Legrand",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "South Florida",
+          "player": "Jaden Alexis",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Tulane",
+          "player": "Warren Roberts, Jr.",
+          "position": "BAN",
+          "status": "Questionable"
+        },
+        {
+          "team": "Tulane",
+          "player": "Armani Cargo",
+          "position": "CB",
+          "status": "Out"
+        },
+        {
+          "team": "Tulane",
+          "player": "Justin Agu",
+          "position": "CB",
+          "status": "Out"
+        },
+        {
+          "team": "Tulane",
+          "player": "Josh Lewis",
+          "position": "DL",
+          "status": "Questionable"
+        },
+        {
+          "team": "Tulane",
+          "player": "Kameron Hamilton",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Tulane",
+          "player": "Chris Rodgers",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Tulane",
+          "player": "Grayson McPherson",
+          "position": "LB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Tulane",
+          "player": "John Bock II",
+          "position": "OL",
+          "status": "Questionable"
+        },
+        {
+          "team": "Tulane",
+          "player": "Ryan Mickow",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Tulane",
+          "player": "Jamauri McClure",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Tulane",
+          "player": "Jack Tchienchou",
+          "position": "S",
+          "status": "Questionable"
+        },
+        {
+          "team": "Tulane",
+          "player": "Kevin Adams III",
+          "position": "S",
+          "status": "Questionable"
+        },
+        {
+          "team": "Tulane",
+          "player": "Gabe Lovorn",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "Tulane",
+          "player": "Ty Thompson",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "Tulane",
+          "player": "Antwaun Parham",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Tulane",
+          "player": "Deuce Hadley Jr.",
+          "position": "WR",
+          "status": "Questionable"
+        },
+        {
+          "team": "Tulane",
+          "player": "Garrett Mmahat",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Tulane",
+          "player": "John Barton",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Tulane",
+          "player": "Walker Davis",
+          "position": "WR",
+          "status": "Out"
+        }
+      ]
     },
     {
       "url": "https://kickoffstatus.com/games/2026-11-28-uab-at-north-texas/",
       "game_date": "2026-11-28",
       "title": "UAB at North Texas Injury Report — Week 13",
-      "reported": null,
-      "coverage": "pending",
-      "players": []
+      "reported": "Sat Nov 28, 11:00 AM PT",
+      "coverage": "report",
+      "players": [
+        {
+          "team": "North Texas",
+          "player": "Caden Jenkins",
+          "position": "CB",
+          "status": "Out"
+        },
+        {
+          "team": "North Texas",
+          "player": "Zach Johnson",
+          "position": "CB",
+          "status": "Out"
+        },
+        {
+          "team": "North Texas",
+          "player": "Avion Carter",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "North Texas",
+          "player": "Kailer Pettijohn",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "North Texas",
+          "player": "Amarion Berry",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "North Texas",
+          "player": "Neto Umeozulu",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "North Texas",
+          "player": "Chaston Ditta",
+          "position": "QB",
+          "status": "Out"
+        },
+        {
+          "team": "North Texas",
+          "player": "Chris Jimerson Jr.",
+          "position": "QB",
+          "status": "Out"
+        },
+        {
+          "team": "North Texas",
+          "player": "Tayven Jackson",
+          "position": "QB",
+          "status": "Questionable"
+        },
+        {
+          "team": "North Texas",
+          "player": "Jahiem White",
+          "position": "RB",
+          "status": "Questionable"
+        },
+        {
+          "team": "North Texas",
+          "player": "Aaden Little",
+          "position": "S",
+          "status": "Out"
+        },
+        {
+          "team": "North Texas",
+          "player": "Julian Knox Sr.",
+          "position": "S",
+          "status": "Out"
+        },
+        {
+          "team": "North Texas",
+          "player": "Taye Seymore",
+          "position": "S",
+          "status": "Out"
+        },
+        {
+          "team": "North Texas",
+          "player": "Brec Long",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "North Texas",
+          "player": "Drew Clemens",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "North Texas",
+          "player": "Corri Milliner",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "North Texas",
+          "player": "Shandon King",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "UAB",
+          "player": "Mykale Hrabowski",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "UAB",
+          "player": "Que Billingsley",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "UAB",
+          "player": "Nigel Tate",
+          "position": "DT",
+          "status": "Out"
+        },
+        {
+          "team": "UAB",
+          "player": "Colby Archie",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "UAB",
+          "player": "Muaaz Byard",
+          "position": "LB",
+          "status": "Out (1St Half)"
+        },
+        {
+          "team": "UAB",
+          "player": "Rhett Cofer",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "UAB",
+          "player": "Keyon Cox",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "UAB",
+          "player": "Antonio Ferguson",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "UAB",
+          "player": "CJ Smith",
+          "position": "WR",
+          "status": "Questionable"
+        },
+        {
+          "team": "UAB",
+          "player": "Jaylen Elder",
+          "position": "WR",
+          "status": "Out"
+        }
+      ]
     },
     {
       "url": "https://kickoffstatus.com/games/2026-11-28-ucf-at-colorado/",
       "game_date": "2026-11-28",
       "title": "UCF at Colorado Injury Report — Week 13",
-      "reported": "Fri Nov 27, 7:00 PM PT",
+      "reported": "Sat Nov 28, 9:30 AM PT",
       "coverage": "report",
       "players": [
         {
@@ -47718,7 +49237,7 @@
           "team": "Colorado",
           "player": "Liona Lefau",
           "position": "LB",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Colorado",
@@ -47748,7 +49267,7 @@
           "team": "UCF",
           "player": "Jayden Jennings",
           "position": "LB",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "UCF",
@@ -47760,7 +49279,7 @@
           "team": "UCF",
           "player": "Henry Tabansi",
           "position": "OL",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "UCF",
@@ -47788,15 +49307,202 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-umass-at-bowling-green/",
       "game_date": "2026-11-28",
       "title": "UMass at Bowling Green Injury Report — Week 13",
-      "reported": null,
-      "coverage": "pending",
-      "players": []
+      "reported": "Sat Nov 28, 11:30 AM PT",
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Bowling Green",
+          "player": "JoJo Johnson",
+          "position": "CB",
+          "status": "Out"
+        },
+        {
+          "team": "Bowling Green",
+          "player": "Rico Garcia",
+          "position": "CB",
+          "status": "Out"
+        },
+        {
+          "team": "Bowling Green",
+          "player": "Elijah Durham-Smith",
+          "position": "DL",
+          "status": "Questionable"
+        },
+        {
+          "team": "Bowling Green",
+          "player": "Timothy Taylor Jr.",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Bowling Green",
+          "player": "Dayln White",
+          "position": "DT",
+          "status": "Out"
+        },
+        {
+          "team": "Bowling Green",
+          "player": "Leo Kemp",
+          "position": "FB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Bowling Green",
+          "player": "Jabari Mitchell",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Bowling Green",
+          "player": "Jonathan Goins",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Bowling Green",
+          "player": "Maddux Murphy",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Bowling Green",
+          "player": "Pete Pendergest",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Bowling Green",
+          "player": "Ethan Kraatz",
+          "position": "OT",
+          "status": "Out"
+        },
+        {
+          "team": "Bowling Green",
+          "player": "Jay Kastantin",
+          "position": "QB",
+          "status": "Out"
+        },
+        {
+          "team": "Bowling Green",
+          "player": "Austyn Dendy",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Bowling Green",
+          "player": "Jeremiah Scoby",
+          "position": "TE",
+          "status": "Questionable"
+        },
+        {
+          "team": "Bowling Green",
+          "player": "Trent Taylor",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "Bowling Green",
+          "player": "Austin Clay",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Bowling Green",
+          "player": "Isaiah Dawson",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Bowling Green",
+          "player": "Winn Sharp",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "UMass",
+          "player": "Joshua Nobles",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "UMass",
+          "player": "Justin Krueger",
+          "position": "DL",
+          "status": "Questionable"
+        },
+        {
+          "team": "UMass",
+          "player": "Romando Johnson",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "UMass",
+          "player": "William DePaepe",
+          "position": "DL",
+          "status": "Questionable"
+        },
+        {
+          "team": "UMass",
+          "player": "Zachary Betts",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "UMass",
+          "player": "Grant Mills",
+          "position": "LS",
+          "status": "Out"
+        },
+        {
+          "team": "UMass",
+          "player": "Greg Klingensmith",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "UMass",
+          "player": "William \"Pop\" Watson III",
+          "position": "QB",
+          "status": "Out"
+        },
+        {
+          "team": "UMass",
+          "player": "Jordan Washington",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "UMass",
+          "player": "Zeraun Daniel",
+          "position": "S",
+          "status": "Out"
+        },
+        {
+          "team": "UMass",
+          "player": "Dallas Elliott",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "UMass",
+          "player": "Joseph Griffin Jr.",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "UMass",
+          "player": "T.Y. Harding",
+          "position": "WR",
+          "status": "Out"
+        }
+      ]
     },
     {
       "url": "https://kickoffstatus.com/games/2026-11-28-usc-at-ucla/",
       "game_date": "2026-11-28",
       "title": "USC at UCLA Injury Report — Week 13",
-      "reported": "Fri Nov 27, 5:00 PM PT",
+      "reported": "Sat Nov 28, 10:30 AM PT",
       "coverage": "report",
       "players": [
         {
@@ -47809,7 +49515,7 @@
           "team": "UCLA",
           "player": "Jalen Woods",
           "position": "LB",
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "team": "UCLA",
@@ -47845,7 +49551,7 @@
           "team": "UCLA",
           "player": "Ty Dieffenbach",
           "position": "QB",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "UCLA",
@@ -47949,7 +49655,7 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-utep-at-northern-illinois/",
       "game_date": "2026-11-28",
       "title": "UTEP at Northern Illinois Injury Report — Week 13",
-      "reported": "Sat Nov 28, 6:55 AM PT",
+      "reported": "Sat Nov 28, 8:21 AM PT",
       "coverage": "report",
       "players": [
         {
@@ -47974,7 +49680,7 @@
           "team": "Northern Illinois",
           "player": "James Bradley",
           "position": "DE",
-          "status": "Questionable"
+          "status": "Not Listed"
         },
         {
           "team": "Northern Illinois",
@@ -47987,6 +49693,12 @@
           "player": "JT King",
           "position": "DE",
           "status": "Out"
+        },
+        {
+          "team": "Northern Illinois",
+          "player": "Kole Sneed",
+          "position": "DE",
+          "status": "Questionable"
         },
         {
           "team": "Northern Illinois",
@@ -48040,6 +49752,12 @@
           "team": "Northern Illinois",
           "player": "Landon Hron",
           "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Northern Illinois",
+          "player": "Luke Skartvedt",
+          "position": "OL",
           "status": "Questionable"
         },
         {
@@ -48052,6 +49770,12 @@
           "team": "Northern Illinois",
           "player": "Carter Klementzos",
           "position": "P",
+          "status": "Questionable"
+        },
+        {
+          "team": "Northern Illinois",
+          "player": "Telly Johnson Jr.",
+          "position": "RB",
           "status": "Questionable"
         },
         {
@@ -48118,7 +49842,7 @@
           "team": "UTEP",
           "player": "Shakaun Bowser",
           "position": "DL",
-          "status": "Questionable"
+          "status": "Not Listed"
         },
         {
           "team": "UTEP",
@@ -48160,7 +49884,7 @@
           "team": "UTEP",
           "player": "Tavorus Jones",
           "position": "RB",
-          "status": "Questionable"
+          "status": "Not Listed"
         },
         {
           "team": "UTEP",
@@ -48180,7 +49904,7 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-virginia-at-virginia-tech/",
       "game_date": "2026-11-28",
       "title": "Virginia at Virginia Tech Injury Report — Week 13",
-      "reported": "Fri Nov 27, 5:00 PM PT",
+      "reported": "Sat Nov 28, 10:00 AM PT",
       "coverage": "report",
       "players": [
         {
@@ -48217,7 +49941,7 @@
           "team": "Virginia",
           "player": "Emmett Laws",
           "position": "DL",
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "team": "Virginia",
@@ -48277,7 +50001,7 @@
           "team": "Virginia",
           "player": "Justin Terry",
           "position": "OL",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "team": "Virginia",
@@ -48295,7 +50019,7 @@
           "team": "Virginia",
           "player": "Montavious Cunningham",
           "position": "OL",
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "team": "Virginia",
@@ -48313,7 +50037,7 @@
           "team": "Virginia",
           "player": "Marcellous Hawkins",
           "position": "RB",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "team": "Virginia",
@@ -48325,7 +50049,7 @@
           "team": "Virginia",
           "player": "Luke Stuewe",
           "position": "WR",
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "team": "Virginia",
@@ -48339,7 +50063,7 @@
       "url": "https://kickoffstatus.com/games/2026-11-28-washington-at-oregon/",
       "game_date": "2026-11-28",
       "title": "Washington at Oregon Injury Report — Week 13",
-      "reported": "Fri Nov 27, 5:00 PM PT",
+      "reported": "Sat Nov 28, 2:30 PM PT",
       "coverage": "report",
       "players": [
         {
@@ -48388,13 +50112,13 @@
           "team": "Oregon",
           "player": "Dierre Hill Jr.",
           "position": "RB",
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "team": "Oregon",
           "player": "Jordon Davison",
           "position": "RB",
-          "status": "Probable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "Washington",
@@ -48412,7 +50136,7 @@
           "team": "Washington",
           "player": "Darin Conley",
           "position": "DL",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Washington",
@@ -48424,7 +50148,7 @@
           "team": "Washington",
           "player": "Logan George",
           "position": "EDG",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Washington",
@@ -48436,7 +50160,7 @@
           "team": "Washington",
           "player": "John Mills",
           "position": "OL",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Washington",
@@ -48466,7 +50190,7 @@
           "team": "Washington",
           "player": "Chris Lawson",
           "position": "WR",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Washington",
@@ -48478,7 +50202,7 @@
           "team": "Washington",
           "player": "Dezmen Roebuck",
           "position": "WR",
-          "status": "Probable"
+          "status": "Available"
         }
       ]
     },
