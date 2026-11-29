@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-11-29T13:02:20+00:00",
+  "imported_at": "2026-11-29T21:36:53+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -50392,6 +50392,14 @@
       "players": []
     },
     {
+      "url": "https://kickoffstatus.com/games/2026-12-04-north-dakota-state-at-new-mexico/",
+      "game_date": "2026-12-04",
+      "title": "North Dakota State at New Mexico Injury Report — Week 14",
+      "reported": null,
+      "coverage": "pending",
+      "players": []
+    },
+    {
       "url": "https://kickoffstatus.com/games/2026-12-04-san-diego-state-at-boise-state/",
       "game_date": "2026-12-04",
       "title": "San Diego State at Boise State Injury Report — Week 14",
@@ -50411,6 +50419,46 @@
       "url": "https://kickoffstatus.com/games/2026-12-04-texas-tech-at-utah/",
       "game_date": "2026-12-04",
       "title": "Texas Tech vs Utah Injury Report — Week 14",
+      "reported": null,
+      "coverage": "pending",
+      "players": []
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-05-indiana-at-ucla/",
+      "game_date": "2026-12-05",
+      "title": "Indiana vs UCLA Injury Report — Week 14",
+      "reported": null,
+      "coverage": "pending",
+      "players": []
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-05-north-texas-at-utsa/",
+      "game_date": "2026-12-05",
+      "title": "North Texas at UTSA Injury Report — Week 14",
+      "reported": null,
+      "coverage": "pending",
+      "players": []
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-05-texas-at-georgia/",
+      "game_date": "2026-12-05",
+      "title": "Texas vs Georgia Injury Report — Week 14",
+      "reported": null,
+      "coverage": "pending",
+      "players": []
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-05-toledo-at-buffalo/",
+      "game_date": "2026-12-05",
+      "title": "Toledo vs Buffalo Injury Report — Week 14",
+      "reported": null,
+      "coverage": "pending",
+      "players": []
+    },
+    {
+      "url": "https://kickoffstatus.com/games/2026-12-05-wake-forest-at-miami/",
+      "game_date": "2026-12-05",
+      "title": "Wake Forest vs Miami Injury Report — Week 14",
       "reported": null,
       "coverage": "pending",
       "players": []
