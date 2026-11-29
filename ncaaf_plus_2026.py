@@ -384,46 +384,51 @@ def get_db(team):
     return TEAM_DB.get(name) if name else None
 
 AP_RANKS = {
-    # AP Top 25 Poll — Rivalry Week (Nov 22, 2026; entering final regular-season week)
-    # Source: Associated Press poll; confirmed via Yahoo Sports live game coverage
-    # Texas confirmed #3; Ohio State #21; Ole Miss #22; Nebraska #25 (via game tags)
-    # Utah #2 (11-0); Iowa #13; Florida #20 — all confirmed by Yahoo live blog Nov 27
-    # Receiving votes (not ranked): Missouri, New Mexico, UTSA, Kentucky
-    "Georgia":1,"Utah":2,"Texas":3,"Notre Dame":4,"Miami":5,
-    "Alabama":6,"Tennessee":7,"Wake Forest":8,"Texas Tech":9,"UCLA":10,
-    "BYU":11,"Indiana":12,"Iowa":13,"Liberty":14,"Oregon":15,
-    "USC":16,"Arizona":17,"Houston":18,"Louisville":19,"Florida":20,
-    "Ohio State":21,"Ole Miss":22,"Oklahoma":23,"Boise State":24,"Nebraska":25,
+    # AP Top 25 Poll — Post-Rivalry Week (Nov 29, 2026; entering conference championship week)
+    # Source: CBS Sports projected poll (Chip Patterson, Nov 29 2026) based on rivalry week results
+    # Key movers: Ohio State +7 (beat Michigan 45-0); Washington enters (beat Oregon 2OT);
+    # Auburn enters (Iron Bowl 30-23); Alabama -6 (lost Iron Bowl); UCLA -4 (lost to USC 45-10)
+    # Receiving votes: New Mexico, Nebraska, UTSA, Kentucky, Auburn (now ranked #25)
+    "Georgia":1,"Utah":2,"Notre Dame":3,"Miami":4,"Texas":5,
+    "Tennessee":6,"Wake Forest":7,"Texas Tech":8,"BYU":9,"Indiana":10,
+    "Iowa":11,"Alabama":12,"USC":13,"UCLA":14,"Arizona":15,
+    "Houston":16,"Oklahoma":17,"Ohio State":18,"Florida":19,"Liberty":20,
+    "Washington":21,"Oregon":22,"Boise State":23,"Ole Miss":24,"Auburn":25,
 }
 
-# ── TEAM RECORDS (updated weekly — going into Week 13, Nov 28) ────────────────────────────
+# ── TEAM RECORDS (updated weekly — going into Week 14, Nov 29) ────────────────────────────
 TEAM_RECORDS = {
-    # Ranked teams — updated through Fri Nov 27 games (Rivalry/Thanksgiving)
-    # Texas 10-2 (beat A&M 16-6); Iowa 10-2 (beat Nebraska 31-7); Florida 8-4 (beat FSU 26-10)
-    # Ole Miss 8-4 (beat Miss State 41-17); Utah 12-0 (beat WVU 24-0 est.); Texas Tech 11-1 (beat TCU 48-27)
-    "Georgia":"10-1","Utah":"12-0","Texas":"10-2","Notre Dame":"10-1","Miami":"10-1",
-    "Alabama":"9-2","Tennessee":"9-2","Wake Forest":"10-1","Texas Tech":"11-1","UCLA":"10-1",
-    "BYU":"9-2","Indiana":"9-2","Iowa":"10-2","Liberty":"10-1","Oregon":"8-3",
-    "USC":"8-3","Arizona":"8-3","Houston":"8-3","Louisville":"8-3","Florida":"8-4",
-    "Ohio State":"7-4","Ole Miss":"8-4","Oklahoma":"7-4","Boise State":"9-2","Nebraska":"7-5",
-    "Missouri":"7-4","Kentucky":"7-4","Memphis":"8-4","South Carolina":"7-4",
+    # Ranked teams — final regular-season records after Rivalry/Thanksgiving week (Nov 24-28)
+    # Saturday rivalry results: Georgia 11-1 (beat GT); ND 11-1 (beat Syr 52-17); Miami 11-1 (beat BC 45-11)
+    # Tennessee 10-2 (beat Vandy 26-12); Wake Forest 11-1 (beat Duke 31-7); BYU 10-2 (beat Cincy 42-10)
+    # Indiana 10-2 (beat Purdue 41-14); Alabama 9-3 (lost Iron Bowl 23-30); Auburn 8-4 (beat Bama)
+    # USC 9-3 (beat UCLA 45-10); UCLA 10-2 (lost to USC); Oklahoma 8-4 (beat Missouri 34-31)
+    # Ohio State 8-4 (beat Michigan 45-0); Florida 9-4 (beat FSU 26-10); Liberty 11-1 (beat Mo St 52-29)
+    # Washington 8-4 (beat Oregon 2OT); Oregon 8-4 (lost to Wash 2OT); Boise St 10-2 (beat CSU 49-28)
+    # Ole Miss 9-4 (beat Miss St 41-17 Egg Bowl); Texas Tech 12-1 (beat TCU 48-27 on Thanksgiving)
+    "Georgia":"11-1","Utah":"12-0","Notre Dame":"11-1","Miami":"11-1","Texas":"11-2",
+    "Tennessee":"10-2","Wake Forest":"11-1","Texas Tech":"12-1","BYU":"10-2","Indiana":"10-2",
+    "Iowa":"11-2","Alabama":"9-3","USC":"9-3","UCLA":"10-2","Arizona":"8-3",
+    "Houston":"8-3","Oklahoma":"8-4","Ohio State":"8-4","Florida":"9-4","Liberty":"11-1",
+    "Washington":"8-4","Oregon":"8-4","Boise State":"10-2","Ole Miss":"9-4","Auburn":"8-4",
+    "Missouri":"7-5","Kentucky":"7-4","Memphis":"8-4","South Carolina":"7-4",
     "New Mexico":"10-2","LSU":"6-5","SMU":"7-4",
     # SEC
-    "Mississippi State":"5-7","Auburn":"7-4","Arkansas":"4-7","Vanderbilt":"4-7",
+    "Mississippi State":"5-8","Arkansas":"4-7","Vanderbilt":"4-8",
     "Texas A&M":"4-8",
     # Big Ten
-    "Penn State":"6-5","Michigan":"6-5","Wisconsin":"8-4",
-    "Northwestern":"6-5","Minnesota":"6-6","Michigan State":"3-8","Purdue":"3-8",
+    "Penn State":"6-5","Michigan":"6-6","Wisconsin":"8-4",
+    "Northwestern":"6-5","Minnesota":"6-6","Michigan State":"3-8","Purdue":"3-9",
     "Maryland":"4-7","Rutgers":"3-8","Illinois":"6-5",
-    "Washington":"7-4","James Madison":"8-3",
+    "James Madison":"8-3",
     # Big 12
-    "Iowa State":"5-6","Kansas State":"4-7","Oklahoma State":"7-4","TCU":"5-7",
+    "Iowa State":"5-6","Kansas State":"4-7","Oklahoma State":"7-4","TCU":"5-8",
     "West Virginia":"5-7","Kansas":"4-7","Baylor":"6-5","Colorado":"4-7",
-    "Arizona State":"6-5","Cincinnati":"5-6","UCF":"6-5",
+    "Arizona State":"6-5","Cincinnati":"5-7","UCF":"6-5",
     # ACC
-    "Clemson":"7-4","NC State":"5-6","Duke":"6-5","Florida State":"5-7",
-    "Boston College":"5-6","Virginia Tech":"6-5",
-    "Pittsburgh":"6-5","Syracuse":"5-6","North Carolina":"5-6","Georgia Tech":"3-8",
+    "Clemson":"7-4","NC State":"5-6","Duke":"6-6","Florida State":"5-8",
+    "Boston College":"5-7","Virginia Tech":"6-5",
+    "Pittsburgh":"6-5","Syracuse":"5-7","North Carolina":"5-6","Georgia Tech":"3-9",
     # AAC
     "Tulane":"6-5","Navy":"4-6","Army":"5-5","UAB":"6-5",
     "ECU":"7-4","USF":"6-5","UTSA":"10-2","Florida Atlantic":"7-4","Tulsa":"7-5",
@@ -435,7 +440,7 @@ TEAM_RECORDS = {
     "Georgia State":"5-6","South Alabama":"7-5","Louisiana Monroe":"2-9",
     "Marshall":"6-5","Southern Miss":"3-8","Texas State":"7-4",
     # MWC / Pac-12
-    "UNLV":"7-4","Colorado State":"3-9","Air Force":"9-3","Wyoming":"7-4",
+    "UNLV":"7-4","Colorado State":"3-10","Air Force":"9-3","Wyoming":"7-4",
     "Fresno State":"6-5","Nevada":"5-6","San Diego State":"6-5",
     "Washington State":"2-9","Oregon State":"6-5","San Jose State":"5-8",
     "Utah State":"4-7","Hawaii":"3-8","New Mexico State":"3-8",
@@ -447,7 +452,7 @@ TEAM_RECORDS = {
     # C-USA / Indep
     "UTEP":"1-10","FIU":"4-7","JMU":"8-3",
     "Kennesaw State":"5-6","Jacksonville State":"8-3","Sam Houston":"1-10",
-    "Missouri State":"4-7","Western Kentucky":"4-7","Middle Tennessee":"6-5",
+    "Missouri State":"4-8","Western Kentucky":"4-7","Middle Tennessee":"6-5",
     # FCS
     "North Dakota St":"7-1","South Dakota St":"6-2","Montana State":"6-2",
     "Sacramento St":"5-3","Delaware":"6-2","Villanova":"4-3",
