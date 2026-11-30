@@ -384,19 +384,19 @@ def get_db(team):
     return TEAM_DB.get(name) if name else None
 
 AP_RANKS = {
-    # AP Top 25 Poll — Post-Rivalry Week (Nov 29, 2026; entering conference championship week)
-    # Source: CBS Sports projected poll (Chip Patterson, Nov 29 2026) based on rivalry week results
-    # Key movers: Ohio State +7 (beat Michigan 45-0); Washington enters (beat Oregon 2OT);
-    # Auburn enters (Iron Bowl 30-23); Alabama -6 (lost Iron Bowl); UCLA -4 (lost to USC 45-10)
-    # Receiving votes: New Mexico, Nebraska, UTSA, Kentucky, Auburn (now ranked #25)
+    # AP Top 25 Poll — Week 13 official (Nov 29, 2026; entering conference championship week)
+    # Source: Associated Press via collegefootballschedules.com (checked Nov 28, 2026)
+    # Key movers: Alabama +6; Louisville enters at #18; Missouri enters at #24;
+    # Washington OUT (lost 2OT); Auburn OUT; Ohio State falls to #25
+    # Dropped: Washington, Auburn  |  Receiving votes: Kentucky, New Mexico, UTSA, Nebraska
     "Georgia":1,"Utah":2,"Notre Dame":3,"Miami":4,"Texas":5,
-    "Tennessee":6,"Wake Forest":7,"Texas Tech":8,"BYU":9,"Indiana":10,
-    "Iowa":11,"Alabama":12,"USC":13,"UCLA":14,"Arizona":15,
-    "Houston":16,"Oklahoma":17,"Ohio State":18,"Florida":19,"Liberty":20,
-    "Washington":21,"Oregon":22,"Boise State":23,"Ole Miss":24,"Auburn":25,
+    "Alabama":6,"Tennessee":7,"Wake Forest":8,"Texas Tech":9,"UCLA":10,
+    "BYU":11,"Indiana":12,"Iowa":13,"Oregon":14,"USC":15,
+    "Arizona":16,"Houston":17,"Louisville":18,"Oklahoma":19,"Florida":20,
+    "Liberty":21,"Boise State":22,"Ole Miss":23,"Missouri":24,"Ohio State":25,
 }
 
-# ── TEAM RECORDS (updated weekly — going into Week 14, Nov 29) ────────────────────────────
+# ── TEAM RECORDS (updated weekly — going into Conference Championship Week, Nov 30) ───────
 TEAM_RECORDS = {
     # Ranked teams — final regular-season records after Rivalry/Thanksgiving week (Nov 24-28)
     # Saturday rivalry results: Georgia 11-1 (beat GT); ND 11-1 (beat Syr 52-17); Miami 11-1 (beat BC 45-11)
@@ -426,7 +426,7 @@ TEAM_RECORDS = {
     "West Virginia":"5-7","Kansas":"4-7","Baylor":"6-5","Colorado":"4-7",
     "Arizona State":"6-5","Cincinnati":"5-7","UCF":"6-5",
     # ACC
-    "Clemson":"7-4","NC State":"5-6","Duke":"6-6","Florida State":"5-8",
+    "Clemson":"7-4","NC State":"5-6","Duke":"6-6","Florida State":"5-8","Louisville":"8-4",
     "Boston College":"5-7","Virginia Tech":"6-5",
     "Pittsburgh":"6-5","Syracuse":"5-7","North Carolina":"5-6","Georgia Tech":"3-9",
     # AAC
@@ -450,7 +450,7 @@ TEAM_RECORDS = {
     "Ball State":"3-8","Buffalo":"9-3","Central Michigan":"5-6","Akron":"2-10",
     "Eastern Michigan":"5-7","Western Michigan":"8-4","UMass":"5-6","Kent State":"3-9",
     # C-USA / Indep
-    "UTEP":"1-10","FIU":"4-7","JMU":"8-3",
+    "UTEP":"1-10","FIU":"4-7","JMU":"8-3","Louisiana Tech":"10-2",
     "Kennesaw State":"5-6","Jacksonville State":"8-3","Sam Houston":"1-10",
     "Missouri State":"4-8","Western Kentucky":"4-7","Middle Tennessee":"6-5",
     # FCS
