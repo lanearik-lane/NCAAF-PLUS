@@ -396,7 +396,7 @@ AP_RANKS = {
     "Liberty":21,"Boise State":22,"Ole Miss":23,"Missouri":24,"Ohio State":25,
 }
 
-# ── TEAM RECORDS (updated weekly — going into Conference Championship Week, Nov 30) ───────
+# ── TEAM RECORDS (updated weekly — going into Week 14 (Conference Championship), Nov 30) ──
 TEAM_RECORDS = {
     # Ranked teams — final regular-season records after Rivalry/Thanksgiving week (Nov 24-28)
     # Saturday rivalry results: Georgia 11-1 (beat GT); ND 11-1 (beat Syr 52-17); Miami 11-1 (beat BC 45-11)
@@ -406,10 +406,10 @@ TEAM_RECORDS = {
     # Ohio State 8-4 (beat Michigan 45-0); Florida 9-4 (beat FSU 26-10); Liberty 11-1 (beat Mo St 52-29)
     # Washington 8-4 (beat Oregon 2OT); Oregon 8-4 (lost to Wash 2OT); Boise St 10-2 (beat CSU 49-28)
     # Ole Miss 9-4 (beat Miss St 41-17 Egg Bowl); Texas Tech 12-1 (beat TCU 48-27 on Thanksgiving)
-    "Georgia":"11-1","Utah":"12-0","Notre Dame":"11-1","Miami":"11-1","Texas":"11-2",
+    "Georgia":"11-1","Utah":"12-0","Notre Dame":"11-1","Miami":"11-1","Texas":"10-2",
     "Tennessee":"10-2","Wake Forest":"11-1","Texas Tech":"12-1","BYU":"10-2","Indiana":"10-2",
-    "Iowa":"11-2","Alabama":"9-3","USC":"9-3","UCLA":"10-2","Arizona":"8-3",
-    "Houston":"8-3","Oklahoma":"8-4","Ohio State":"8-4","Florida":"9-4","Liberty":"11-1",
+    "Iowa":"11-2","Alabama":"9-3","USC":"9-3","UCLA":"10-2","Arizona":"9-3",
+    "Houston":"9-3","Oklahoma":"8-4","Ohio State":"8-4","Florida":"9-4","Liberty":"11-1",
     "Washington":"8-4","Oregon":"8-4","Boise State":"10-2","Ole Miss":"9-4","Auburn":"8-4",
     "Missouri":"7-5","Kentucky":"7-4","Memphis":"8-4","South Carolina":"7-4",
     "New Mexico":"10-2","LSU":"6-5","SMU":"7-4",
@@ -440,11 +440,12 @@ TEAM_RECORDS = {
     "Georgia State":"5-6","South Alabama":"7-5","Louisiana Monroe":"2-9",
     "Marshall":"6-5","Southern Miss":"3-8","Texas State":"7-4",
     # MWC / Pac-12
-    "UNLV":"7-4","Colorado State":"3-10","Air Force":"9-3","Wyoming":"7-4",
+    "UNLV":"8-4","Colorado State":"3-10","Air Force":"9-3","Wyoming":"7-5",
     "Fresno State":"6-5","Nevada":"5-6","San Diego State":"6-5",
     "Washington State":"2-9","Oregon State":"6-5","San Jose State":"5-8",
     "Utah State":"4-7","Hawaii":"3-8","New Mexico State":"3-8",
     "Northern Illinois":"0-11",
+    "North Dakota St":"10-2",  # joined Mountain West 2026; in conf. championship vs New Mexico
     # MAC (Tue Nov 24: Miami OH 28-24 WMich; EMich 17-12 Kent St; Nov 27: Toledo 34-31 Ohio; Buffalo 17-9 Akron)
     "Toledo":"10-2","Miami (OH)":"8-4","Bowling Green":"3-8","Ohio":"8-4",
     "Ball State":"3-8","Buffalo":"9-3","Central Michigan":"5-6","Akron":"2-10",
@@ -454,7 +455,7 @@ TEAM_RECORDS = {
     "Kennesaw State":"5-6","Jacksonville State":"8-3","Sam Houston":"1-10",
     "Missouri State":"4-8","Western Kentucky":"4-7","Middle Tennessee":"6-5",
     # FCS
-    "North Dakota St":"7-1","South Dakota St":"6-2","Montana State":"6-2",
+    "South Dakota St":"6-2","Montana State":"6-2",
     "Sacramento St":"5-3","Delaware":"6-2","Villanova":"4-3",
     "Eastern Washington":"4-3","Merrimack":"3-5",
     # D-II / D-III
