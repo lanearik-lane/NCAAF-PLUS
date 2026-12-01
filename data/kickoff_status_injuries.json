@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-11-29T21:36:53+00:00",
+  "imported_at": "2026-12-01T05:42:24+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -50380,8 +50380,15 @@
       "game_date": "2026-12-04",
       "title": "Jacksonville State at Liberty Injury Report — Week 14",
       "reported": null,
-      "coverage": "pending",
-      "players": []
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Liberty",
+          "player": "Makai Jackson Liberty",
+          "position": "WR",
+          "status": "Questionable"
+        }
+      ]
     },
     {
       "url": "https://kickoffstatus.com/games/2026-12-04-louisiana-tech-at-georgia-southern/",
@@ -50396,8 +50403,15 @@
       "game_date": "2026-12-04",
       "title": "North Dakota State at New Mexico Injury Report — Week 14",
       "reported": null,
-      "coverage": "pending",
-      "players": []
+      "coverage": "report",
+      "players": [
+        {
+          "team": "New Mexico",
+          "player": "Scottre Humphrey New Mexico",
+          "position": "RB",
+          "status": "Questionable"
+        }
+      ]
     },
     {
       "url": "https://kickoffstatus.com/games/2026-12-04-san-diego-state-at-boise-state/",
@@ -50420,32 +50434,132 @@
       "game_date": "2026-12-04",
       "title": "Texas Tech vs Utah Injury Report — Week 14",
       "reported": null,
-      "coverage": "pending",
-      "players": []
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Utah",
+          "player": "Wayshawn Parker Utah",
+          "position": "RB",
+          "status": "Questionable"
+        }
+      ]
     },
     {
       "url": "https://kickoffstatus.com/games/2026-12-05-indiana-at-ucla/",
       "game_date": "2026-12-05",
       "title": "Indiana vs UCLA Injury Report — Week 14",
       "reported": null,
-      "coverage": "pending",
-      "players": []
+      "coverage": "report",
+      "players": [
+        {
+          "team": "UCLA",
+          "player": "Nico Iamaleava UCLA",
+          "position": "QB",
+          "status": "Out For Season"
+        },
+        {
+          "team": "UCLA",
+          "player": "Ty Dieffenbach UCLA",
+          "position": "QB",
+          "status": "Expected To Play"
+        },
+        {
+          "team": "UCLA",
+          "player": "Khobie Martin Indiana",
+          "position": "RB",
+          "status": "Questionable"
+        }
+      ]
     },
     {
       "url": "https://kickoffstatus.com/games/2026-12-05-north-texas-at-utsa/",
       "game_date": "2026-12-05",
       "title": "North Texas at UTSA Injury Report — Week 14",
       "reported": null,
-      "coverage": "pending",
-      "players": []
+      "coverage": "report",
+      "players": [
+        {
+          "team": "UTSA",
+          "player": "Chaston Ditta North Texas",
+          "position": "QB",
+          "status": "Out"
+        },
+        {
+          "team": "UTSA",
+          "player": "Chris Jimerson Jr. North Texas",
+          "position": "QB",
+          "status": "Out"
+        },
+        {
+          "team": "UTSA",
+          "player": "Tayven Jackson North Texas",
+          "position": "QB",
+          "status": "Questionable"
+        },
+        {
+          "team": "UTSA",
+          "player": "Jahiem White North Texas",
+          "position": "RB",
+          "status": "Questionable"
+        }
+      ]
     },
     {
       "url": "https://kickoffstatus.com/games/2026-12-05-texas-at-georgia/",
       "game_date": "2026-12-05",
       "title": "Texas vs Georgia Injury Report — Week 14",
       "reported": null,
-      "coverage": "pending",
-      "players": []
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Georgia",
+          "player": "Colin Simmons Texas",
+          "position": "EDG",
+          "status": "Out"
+        },
+        {
+          "team": "Georgia",
+          "player": "Andre Cojoe Texas",
+          "position": "OL",
+          "status": "Questionable"
+        },
+        {
+          "team": "Georgia",
+          "player": "Drew Bobo Georgia",
+          "position": "OL",
+          "status": "Questionable"
+        },
+        {
+          "team": "Georgia",
+          "player": "Amaris Williams Georgia",
+          "position": "OLB",
+          "status": "Out"
+        },
+        {
+          "team": "Georgia",
+          "player": "Chauncey Bowens Georgia",
+          "position": "RB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Georgia",
+          "player": "Hollywood Smothers Texas",
+          "position": "RB",
+          "status": "Out For Season"
+        },
+        {
+          "team": "Georgia",
+          "player": "Nate Frazier Georgia",
+          "position": "RB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Georgia",
+          "player": "Landon Roldan Georgia",
+          "position": "WR",
+          "status": "Out"
+        }
+      ]
     },
     {
       "url": "https://kickoffstatus.com/games/2026-12-05-toledo-at-buffalo/",
@@ -50460,8 +50574,21 @@
       "game_date": "2026-12-05",
       "title": "Wake Forest vs Miami Injury Report — Week 14",
       "reported": null,
-      "coverage": "pending",
-      "players": []
+      "coverage": "report",
+      "players": [
+        {
+          "team": "Miami",
+          "player": "Ty Clark III Wake Forest",
+          "position": "RB",
+          "status": "Out For Season"
+        },
+        {
+          "team": "Miami",
+          "player": "Malachi Toney Miami",
+          "position": "WR",
+          "status": "Expected To Play"
+        }
+      ]
     }
   ]
 }
