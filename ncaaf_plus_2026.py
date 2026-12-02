@@ -384,19 +384,19 @@ def get_db(team):
     return TEAM_DB.get(name) if name else None
 
 AP_RANKS = {
-    # AP Top 25 Poll — Week 13 official (Nov 29, 2026; entering conference championship week)
-    # Source: Associated Press via collegefootballschedules.com (checked Nov 28, 2026)
-    # Key movers: Alabama +6; Louisville enters at #18; Missouri enters at #24;
-    # Washington OUT (lost 2OT); Auburn OUT; Ohio State falls to #25
-    # Dropped: Washington, Auburn  |  Receiving votes: Kentucky, New Mexico, UTSA, Nebraska
+    # AP Top 25 Poll — Week 14 official (Dec 2, 2026; conference championship week)
+    # Source: Associated Press via cbssports.com (updated Nov 29, 2026)
+    # Key movers: Alabama falls to #13 (lost Iron Bowl 23-30); Tennessee +1 to #6; Washington re-enters #19
+    # Auburn re-enters at #25; Louisville OUT; Missouri OUT
+    # Dropped: Louisville, Missouri  |  New entries: Washington (#19), Auburn (#25)
     "Georgia":1,"Utah":2,"Notre Dame":3,"Miami":4,"Texas":5,
-    "Alabama":6,"Tennessee":7,"Wake Forest":8,"Texas Tech":9,"UCLA":10,
-    "BYU":11,"Indiana":12,"Iowa":13,"Oregon":14,"USC":15,
-    "Arizona":16,"Houston":17,"Louisville":18,"Oklahoma":19,"Florida":20,
-    "Liberty":21,"Boise State":22,"Ole Miss":23,"Missouri":24,"Ohio State":25,
+    "Tennessee":6,"Wake Forest":7,"Texas Tech":8,"BYU":9,"Indiana":10,
+    "Iowa":11,"USC":12,"Alabama":13,"Arizona":14,"UCLA":15,
+    "Houston":16,"Oklahoma":17,"Florida":18,"Washington":19,"Ohio State":20,
+    "Oregon":21,"Liberty":22,"Boise State":23,"Ole Miss":24,"Auburn":25,
 }
 
-# ── TEAM RECORDS (updated weekly — going into Week 14 (Conference Championship), Nov 30) ──
+# ── TEAM RECORDS (updated weekly — going into Week 14 (Conference Championship), Dec 2) ──
 TEAM_RECORDS = {
     # Ranked teams — final regular-season records after Rivalry/Thanksgiving week (Nov 24-28)
     # Saturday rivalry results: Georgia 11-1 (beat GT); ND 11-1 (beat Syr 52-17); Miami 11-1 (beat BC 45-11)
