@@ -1,19 +1,48 @@
 {
-  "captured_at": "2026-12-02T05:46:47.000Z",
-  "source": "Conference Championship schedule (ESPN/fbschedules.com — manually refreshed Dec 2 2026)",
+  "captured_at": "2026-12-03T12:00:00.000Z",
+  "source": "Yahoo Sports / ESPN (Conference Championship Week schedule, manually compiled)",
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
   "matchups": [
-    {"teams": ["Jacksonville State", "Liberty"],       "time": "Friday, 6:00 pm EST"},
-    {"teams": ["Louisiana Tech", "Georgia Southern"],  "time": "Friday, 7:00 pm EST"},
-    {"teams": ["Texas Tech", "Utah"],                  "time": "Friday, 8:00 pm EST"},
-    {"teams": ["San Diego State", "Boise State"],      "time": "Friday, 8:00 pm EST"},
-    {"teams": ["North Dakota State", "New Mexico"],    "time": "Friday, 9:00 pm EST"},
-    {"teams": ["Wake Forest", "Miami"],                "time": "Saturday, 12:00 pm EST"},
-    {"teams": ["Toledo", "Buffalo"],                   "time": "Saturday, 12:00 pm EST"},
-    {"teams": ["Alabama A&M", "Prairie View A&M"],     "time": "Saturday, 2:00 pm EST"},
-    {"teams": ["Texas", "Georgia"],                    "time": "Saturday, 4:00 pm EST"},
-    {"teams": ["North Texas", "UTSA"],                 "time": "Saturday, 8:00 pm EST"},
-    {"teams": ["UCLA", "Indiana"],                     "time": "Saturday, 8:00 pm EST"}
+    {
+      "teams": ["Jacksonville State", "Liberty"],
+      "time": "Friday, 6:00 pm EST"
+    },
+    {
+      "teams": ["Louisiana Tech", "Georgia Southern"],
+      "time": "Friday, 7:00 pm EST"
+    },
+    {
+      "teams": ["Texas Tech", "Utah"],
+      "time": "Friday, 8:00 pm EST"
+    },
+    {
+      "teams": ["San Diego State", "Boise State"],
+      "time": "Friday, 8:00 pm EST"
+    },
+    {
+      "teams": ["North Dakota State", "New Mexico"],
+      "time": "Friday, 9:00 pm EST"
+    },
+    {
+      "teams": ["Wake Forest", "Miami"],
+      "time": "Saturday, 12:00 pm EST"
+    },
+    {
+      "teams": ["Toledo", "Buffalo"],
+      "time": "Saturday, 12:00 pm EST"
+    },
+    {
+      "teams": ["Texas", "Georgia"],
+      "time": "Saturday, 4:00 pm EST"
+    },
+    {
+      "teams": ["Indiana", "UCLA"],
+      "time": "Saturday, 8:00 pm EST"
+    },
+    {
+      "teams": ["North Texas", "UTSA"],
+      "time": "Saturday, 8:00 pm EST"
+    }
   ]
 }
