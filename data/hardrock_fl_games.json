@@ -1,48 +1,52 @@
 {
-  "captured_at": "2026-12-03T12:00:00.000Z",
-  "source": "Yahoo Sports / ESPN (Conference Championship Week schedule, manually compiled)",
+  "captured_at": "2026-12-04T05:45:00.000Z",
+  "source": "Conference championship schedules (manual refresh — ESPN API blocked); via fubo.tv/sportsbrackets.net",
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
   "matchups": [
     {
       "teams": ["Jacksonville State", "Liberty"],
-      "time": "Friday, 6:00 pm EST"
+      "time": "Friday, 6:00 pm EDT"
     },
     {
       "teams": ["Louisiana Tech", "Georgia Southern"],
-      "time": "Friday, 7:00 pm EST"
+      "time": "Friday, 7:00 pm EDT"
     },
     {
       "teams": ["Texas Tech", "Utah"],
-      "time": "Friday, 8:00 pm EST"
+      "time": "Friday, 8:00 pm EDT"
     },
     {
       "teams": ["San Diego State", "Boise State"],
-      "time": "Friday, 8:00 pm EST"
+      "time": "Friday, 8:00 pm EDT"
     },
     {
-      "teams": ["North Dakota State", "New Mexico"],
-      "time": "Friday, 9:00 pm EST"
+      "teams": ["North Dakota St", "New Mexico"],
+      "time": "Friday, 9:00 pm EDT"
     },
     {
       "teams": ["Wake Forest", "Miami"],
-      "time": "Saturday, 12:00 pm EST"
+      "time": "Saturday, 12:00 pm EDT"
     },
     {
       "teams": ["Toledo", "Buffalo"],
-      "time": "Saturday, 12:00 pm EST"
+      "time": "Saturday, 12:00 pm EDT"
+    },
+    {
+      "teams": ["Alabama A&M", "Prairie View A&M"],
+      "time": "Saturday, 2:00 pm EDT"
     },
     {
       "teams": ["Texas", "Georgia"],
-      "time": "Saturday, 4:00 pm EST"
+      "time": "Saturday, 4:00 pm EDT"
     },
     {
       "teams": ["Indiana", "UCLA"],
-      "time": "Saturday, 8:00 pm EST"
+      "time": "Saturday, 8:00 pm EDT"
     },
     {
       "teams": ["North Texas", "UTSA"],
-      "time": "Saturday, 8:00 pm EST"
+      "time": "Saturday, 8:00 pm EDT"
     }
   ]
 }

@@ -1551,16 +1551,20 @@ SCHEDULE = {
         G("North Central","Wheaton IL",   "1:00 PM","—","CCIW","Anderson Athletic Complex, Wheaton IL","D-III"),
         G("Wisconsin-Whitewater","UW-Eau Claire","1:00 PM","—","WIAC","Carson Park, Eau Claire WI","D-III"),
     ],
-    14: [  # Conference Championships — Dec 5-6
-        G("TBD","TBD (SEC Champ)","4:00 PM","CBS","SEC","Mercedes-Benz Stadium, Atlanta GA",neutral=True),
-        G("TBD","TBD (Big Ten Champ)","8:00 PM","FOX","Big Ten","Lucas Oil Stadium, Indianapolis IN",neutral=True),
-        G("TBD","TBD (ACC Champ)","8:00 PM","ESPN","ACC","Bank of America Stadium, Charlotte NC",neutral=True),
-        G("TBD","TBD (Big 12 Champ)","12:00 PM","ABC","Big 12","AT&T Stadium, Arlington TX",neutral=True),
-        G("TBD","TBD (Pac-12 Champ)","9:00 PM","ESPN","Pac-12","Allegiant Stadium, Las Vegas NV",neutral=True),
-        G("TBD","TBD (AAC Champ)","12:00 PM","ESPN","AAC","—",neutral=True),
-        G("TBD","TBD (MWC Champ)","3:30 PM","FOX","MWC","—",neutral=True),
-        G("TBD","TBD (Sun Belt Champ)","12:00 PM","ESPN","Sun Belt","—",neutral=True),
-        G("TBD","TBD (MAC Champ)","12:00 PM","ESPN","MAC","—",neutral=True),
+    14: [  # Conference Championships — Dec 4-5, 2026
+        # ── Friday, Dec 4 ──
+        G("Jacksonville State","Liberty","6:00 PM","CBSSN","CUSA","Williams Stadium, Lynchburg VA"),
+        G("Louisiana Tech","Georgia Southern","7:00 PM","ESPN","Sun Belt","Allen E. Paulson Stadium, Statesboro GA"),
+        G("Texas Tech","Utah","8:00 PM","ABC","Big 12","AT&T Stadium, Arlington TX",neutral=True),
+        G("San Diego State","Boise State","8:00 PM","CBS","Pac-12","Albertsons Stadium, Boise ID"),
+        G("North Dakota St","New Mexico","9:00 PM","FOX","MWC","University Stadium, Albuquerque NM"),
+        # ── Saturday, Dec 5 ──
+        G("Wake Forest","Miami","12:00 PM","ABC","ACC","Bank of America Stadium, Charlotte NC",neutral=True),
+        G("Toledo","Buffalo","12:00 PM","ESPN","MAC","Ford Field, Detroit MI",neutral=True),
+        G("Alabama A&M","Prairie View A&M","2:00 PM","ESPN2","SWAC","Panther Stadium, Prairie View TX","FCS"),
+        G("Texas","Georgia","4:00 PM","ABC","SEC","Mercedes-Benz Stadium, Atlanta GA",neutral=True),
+        G("Indiana","UCLA","8:00 PM","FOX","Big Ten","Lucas Oil Stadium, Indianapolis IN",neutral=True),
+        G("North Texas","UTSA","8:00 PM","ABC","AAC","Alamodome, San Antonio TX"),
         # FCS Playoffs
         G("FCS Seed 1","FCS Seed 16","12:00 PM","ESPN+","FCS Playoffs","Campus Sites","FCS"),
         G("FCS Seed 2","FCS Seed 15","12:00 PM","ESPN+","FCS Playoffs","Campus Sites","FCS"),
