@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-04T01:49:52+00:00",
+  "imported_at": "2026-12-04T13:40:28+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -50688,7 +50688,7 @@
       "url": "https://kickoffstatus.com/games/2026-12-04-san-diego-state-at-boise-state/",
       "game_date": "2026-12-04",
       "title": "San Diego State at Boise State Injury Report — Week 14",
-      "reported": "Wed Dec 2, 7:03 PM PT",
+      "reported": "Thu Dec 3, 7:04 PM PT",
       "coverage": "report",
       "players": [
         {
@@ -50827,7 +50827,7 @@
       "url": "https://kickoffstatus.com/games/2026-12-04-texas-tech-at-utah/",
       "game_date": "2026-12-04",
       "title": "Texas Tech vs Utah Injury Report — Week 14",
-      "reported": "Wed Dec 2, 7:00 PM PT",
+      "reported": "Thu Dec 3, 7:00 PM PT",
       "coverage": "report",
       "players": [
         {
@@ -50840,7 +50840,7 @@
           "team": "Texas Tech",
           "player": "Wesley Smith",
           "position": "LB",
-          "status": "Questionable"
+          "status": "Probable"
         },
         {
           "team": "Texas Tech",
@@ -50858,19 +50858,19 @@
           "team": "Texas Tech",
           "player": "LaDamion Guyton",
           "position": "OLB",
-          "status": "Questionable"
+          "status": "Probable"
         },
         {
           "team": "Texas Tech",
           "player": "Quinten Joyner",
           "position": "RB",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Texas Tech",
           "player": "Marcus Ramon-Edwards",
           "position": "S",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Texas Tech",
@@ -50882,7 +50882,7 @@
           "team": "Texas Tech",
           "player": "Peyton Morgan",
           "position": "S",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Texas Tech",
@@ -50894,7 +50894,7 @@
           "team": "Utah",
           "player": "Karson Kaufusi",
           "position": "DT",
-          "status": "Questionable"
+          "status": "Probable"
         },
         {
           "team": "Utah",
