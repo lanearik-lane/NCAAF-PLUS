@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-04T13:40:28+00:00",
+  "imported_at": "2026-12-04T21:52:24+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -50394,7 +50394,7 @@
       "url": "https://kickoffstatus.com/games/2026-12-04-louisiana-tech-at-georgia-southern/",
       "game_date": "2026-12-04",
       "title": "Louisiana Tech at Georgia Southern Injury Report — Week 14",
-      "reported": "Tue Dec 1, 5:55 PM PT",
+      "reported": "Fri Dec 4, 7:34 AM PT",
       "coverage": "report",
       "players": [
         {
@@ -50449,7 +50449,7 @@
           "team": "Georgia Southern",
           "player": "Blake Ford",
           "position": "SP",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "Georgia Southern",
@@ -50487,7 +50487,7 @@
       "url": "https://kickoffstatus.com/games/2026-12-04-north-dakota-state-at-new-mexico/",
       "game_date": "2026-12-04",
       "title": "North Dakota State at New Mexico Injury Report — Week 14",
-      "reported": "Wed Dec 2, 2:34 PM PT",
+      "reported": "Fri Dec 4, 9:20 AM PT",
       "coverage": "report",
       "players": [
         {
