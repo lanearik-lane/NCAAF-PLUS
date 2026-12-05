@@ -1,6 +1,6 @@
 {
   "source": "Kickoff Status",
-  "imported_at": "2026-12-04T21:52:24+00:00",
+  "imported_at": "2026-12-05T03:26:14+00:00",
   "games": [
     {
       "url": "https://kickoffstatus.com/games/2026-10-30-baylor-at-ucf/",
@@ -50379,9 +50379,231 @@
       "url": "https://kickoffstatus.com/games/2026-12-04-jacksonville-state-at-liberty/",
       "game_date": "2026-12-04",
       "title": "Jacksonville State at Liberty Injury Report — Week 14",
-      "reported": null,
+      "reported": "Fri Dec 4, 8:30 AM PT",
       "coverage": "report",
       "players": [
+        {
+          "team": "Jacksonville State",
+          "player": "Keiyon Turner",
+          "position": "CB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "RJ Rainer",
+          "position": "CB",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Tre'Quon Fegans",
+          "position": "DB",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Jumarion Larry",
+          "position": "DE",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Nii Addy",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Mac Sanders",
+          "position": "LB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Britin Witt",
+          "position": "OL",
+          "status": "Questionable"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Caleb Holmes",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Cameron Stancil",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Lance Johnson",
+          "position": "OL",
+          "status": "Questionable"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Ryland Bragg",
+          "position": "OL",
+          "status": "Questionable"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Andrew Paul",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Cedric Kouemi",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Lucas Farrington",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Marc Woods",
+          "position": "S",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Rob Billings",
+          "position": "S",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Walker O'Steen",
+          "position": "S",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Kam Bell",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Shane Payton Hodges",
+          "position": "TE",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Franklin Baret Jr.",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Gabe Glover",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Jacksonville State",
+          "player": "Nabi Hoyt",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Kennedi Bailey",
+          "position": "CB",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Ethan Crisp",
+          "position": "DE",
+          "status": "Questionable"
+        },
+        {
+          "team": "Liberty",
+          "player": "Aaron Hester",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Lorenzo Payne",
+          "position": "DL",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Michael Floyde",
+          "position": "DL",
+          "status": "Questionable"
+        },
+        {
+          "team": "Liberty",
+          "player": "Tyler Black",
+          "position": "K",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Deuce Spurlock",
+          "position": "LB",
+          "status": "Questionable"
+        },
+        {
+          "team": "Liberty",
+          "player": "Kyle Ferm",
+          "position": "LB",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Alex Birchmeier",
+          "position": "OL",
+          "status": "Questionable"
+        },
+        {
+          "team": "Liberty",
+          "player": "Austin Anderson",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Erwil Anthony, Jr.",
+          "position": "OL",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Justin Marshall",
+          "position": "RB",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Andrew Ryman",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Bryce Randolph",
+          "position": "WR",
+          "status": "Out"
+        },
+        {
+          "team": "Liberty",
+          "player": "Makai Jackson",
+          "position": "WR",
+          "status": "Questionable"
+        },
         {
           "team": "Liberty",
           "player": "Makai Jackson Liberty",
@@ -50487,7 +50709,7 @@
       "url": "https://kickoffstatus.com/games/2026-12-04-north-dakota-state-at-new-mexico/",
       "game_date": "2026-12-04",
       "title": "North Dakota State at New Mexico Injury Report — Week 14",
-      "reported": "Fri Dec 4, 9:20 AM PT",
+      "reported": "Fri Dec 4, 2:09 PM PT",
       "coverage": "report",
       "players": [
         {
@@ -50506,7 +50728,7 @@
           "team": "New Mexico",
           "player": "Jaxton Eck",
           "position": "LB",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
           "team": "New Mexico",
@@ -50688,7 +50910,7 @@
       "url": "https://kickoffstatus.com/games/2026-12-04-san-diego-state-at-boise-state/",
       "game_date": "2026-12-04",
       "title": "San Diego State at Boise State Injury Report — Week 14",
-      "reported": "Thu Dec 3, 7:04 PM PT",
+      "reported": "Fri Dec 4, 3:05 PM PT",
       "coverage": "report",
       "players": [
         {
@@ -50731,19 +50953,19 @@
           "team": "San Diego State",
           "player": "Tano Letuli",
           "position": "ILB",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "San Diego State",
           "player": "Dennis Jones",
           "position": "OL",
-          "status": "Probable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "San Diego State",
           "player": "Dom Coelho",
           "position": "OLB",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "San Diego State",
@@ -50755,7 +50977,7 @@
           "team": "San Diego State",
           "player": "Javion Kinnard",
           "position": "RB",
-          "status": "Probable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "San Diego State",
@@ -50773,7 +50995,7 @@
           "team": "San Diego State",
           "player": "Jackson Ford",
           "position": "TE",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "San Diego State",
@@ -50791,7 +51013,7 @@
           "team": "San Diego State",
           "player": "Donovan Brown",
           "position": "WR",
-          "status": "Probable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "San Diego State",
@@ -50803,7 +51025,7 @@
           "team": "San Diego State",
           "player": "Jaylon Hawkins",
           "position": "WR",
-          "status": "Probable"
+          "status": "Game-Time Decision"
         }
       ]
     },
@@ -50827,7 +51049,7 @@
       "url": "https://kickoffstatus.com/games/2026-12-04-texas-tech-at-utah/",
       "game_date": "2026-12-04",
       "title": "Texas Tech vs Utah Injury Report — Week 14",
-      "reported": "Thu Dec 3, 7:00 PM PT",
+      "reported": "Fri Dec 4, 3:30 PM PT",
       "coverage": "report",
       "players": [
         {
@@ -50840,7 +51062,7 @@
           "team": "Texas Tech",
           "player": "Wesley Smith",
           "position": "LB",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Texas Tech",
@@ -50858,7 +51080,7 @@
           "team": "Texas Tech",
           "player": "LaDamion Guyton",
           "position": "OLB",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Texas Tech",
@@ -50894,13 +51116,13 @@
           "team": "Utah",
           "player": "Karson Kaufusi",
           "position": "DT",
-          "status": "Probable"
+          "status": "Game-Time Decision"
         },
         {
           "team": "Utah",
           "player": "Logan Castor",
           "position": "LS",
-          "status": "Questionable"
+          "status": "Game-Time Decision"
         }
       ]
     },
@@ -50908,7 +51130,7 @@
       "url": "https://kickoffstatus.com/games/2026-12-05-indiana-at-ucla/",
       "game_date": "2026-12-05",
       "title": "Indiana vs UCLA Injury Report — Week 14",
-      "reported": "Thu Dec 3, 5:00 PM PT",
+      "reported": "Fri Dec 4, 5:00 PM PT",
       "coverage": "report",
       "players": [
         {
@@ -50921,7 +51143,7 @@
           "team": "Indiana",
           "player": "Kellan Wyatt",
           "position": "DL",
-          "status": "Questionable"
+          "status": "Probable"
         },
         {
           "team": "Indiana",
@@ -51046,7 +51268,7 @@
       "url": "https://kickoffstatus.com/games/2026-12-05-texas-at-georgia/",
       "game_date": "2026-12-05",
       "title": "Texas vs Georgia Injury Report — Week 14",
-      "reported": "Thu Dec 3, 5:10 PM PT",
+      "reported": "Fri Dec 4, 5:10 PM PT",
       "coverage": "report",
       "players": [
         {
@@ -51137,7 +51359,7 @@
           "team": "Texas",
           "player": "Zina Umeozulu",
           "position": "EDG",
-          "status": "Questionable"
+          "status": "Probable"
         },
         {
           "team": "Texas",
@@ -51183,7 +51405,7 @@
       "url": "https://kickoffstatus.com/games/2026-12-05-wake-forest-at-miami/",
       "game_date": "2026-12-05",
       "title": "Wake Forest vs Miami Injury Report — Week 14",
-      "reported": "Thu Dec 3, 5:00 PM PT",
+      "reported": "Fri Dec 4, 5:00 PM PT",
       "coverage": "report",
       "players": [
         {
@@ -51250,13 +51472,13 @@
           "team": "Wake Forest",
           "player": "Rushaun Tongue",
           "position": "DB",
-          "status": "Doubtful"
+          "status": "Out"
         },
         {
           "team": "Wake Forest",
           "player": "Langston Hardy",
           "position": "DL",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Wake Forest",
@@ -51268,7 +51490,7 @@
           "team": "Wake Forest",
           "player": "Aiden Hall",
           "position": "LB",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Wake Forest",
@@ -51286,13 +51508,13 @@
           "team": "Wake Forest",
           "player": "Tolu Olajide",
           "position": "OL",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Wake Forest",
           "player": "Gio Lopez",
           "position": "QB",
-          "status": "Probable"
+          "status": "Available"
         },
         {
           "team": "Wake Forest",
